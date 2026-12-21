@@ -1,10 +1,13 @@
-// Add your Firebase web app config below to enable shared, live messages.
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "PASTE_YOUR_VALUE_HERE",
-  authDomain: "PASTE_YOUR_VALUE_HERE",
-  databaseURL: "PASTE_YOUR_VALUE_HERE",
-  projectId: "PASTE_YOUR_VALUE_HERE",
-  appId: "PASTE_YOUR_VALUE_HERE"
+  apiKey: "AIzaSyDVkYYIdYCSd8BNrxRO_OFyMLwR1PeTPHQ",
+  authDomain: "decorate-my-tree-b5d66.firebaseapp.com",
+  databaseURL: "https://decorate-my-tree-b5d66-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "decorate-my-tree-b5d66",
+  storageBucket: "decorate-my-tree-b5d66.firebasestorage.app",
+  messagingSenderId: "830306615634",
+  appId: "1:830306615634:web:d132c55a9879adcf007a8b",
+  measurementId: "G-CKGKEY7QS8"
 };
 
 const treeArea = document.getElementById("treeArea");
