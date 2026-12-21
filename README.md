@@ -5,6 +5,8 @@ a tiny pixel christmas corner of the internet.
 
 decorate the tree, drop a gift, leave a message, and see what everyone else is adding. festive pixels, wholesome chaos, and christmas vibes.
 
+<img width="720" height="1273" alt="b0fe65a4-1385-4a3c-8c44-a962fb22f9ff_thumb" src="https://github.com/user-attachments/assets/ea674510-7748-4113-961a-15b743c7ff19" />
+
 ## what's in here
 
 - interactive pixel christmas tree
