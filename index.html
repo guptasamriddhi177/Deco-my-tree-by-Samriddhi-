@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Decorate My Tree ✦</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+  <main class="page">
+    <header>
+      <p class="eyebrow">the festive lil corner of the internet</p>
+      <h1>The Gift Tree <span>✦</span></h1>
+      <p class="subtitle">Drop a little love on the tree. No big speech, just cozy holiday vibes.</p>
+    </header>
+
+    <section class="tree-card" aria-label="Interactive Christmas tree">
+      <div class="stats"><span id="giftCount">0 gifts</span><span>tap the tree to leave a little something</span></div>
+      <div id="treeArea" class="tree-area">
+        <div class="star">★</div>
+        <img class="tree-art" src="christmas-tree-art.jpg" alt="A hand-drawn Christmas tree covered in colorful ornaments, ribbons and a golden star">
+        <div id="ornaments" aria-live="polite"></div>
+      </div>
+      <button id="hangButton" class="primary">Add your lil gift ✧</button>
+      <p class="hint" id="hint">Choose a spot on the tree, then add your gift.</p>
+    </section>
+
+    <section class="wall">
+      <h2>Tiny bits of holiday magic</h2>
+      <p>Tap an ornament. Read the note. Catch the cozy.</p>
+      <div id="messageList" class="message-list"><p class="empty">The tree is waiting for its first gift.</p></div>
+    </section>
+    <footer>Built with code, decorated with good vibes · happy holidays ✨</footer>
+  </main>
+
+  <dialog id="writeBox">
+    <form id="giftForm">
+      <button type="button" class="x-button" id="cancelWrite" aria-label="Close">×</button>
+      <h2>Hang a little gift 🎁</h2>
+      <p>Pick an ornament</p>
+      <div class="picker">
+        <label><input type="radio" name="gift" value="🎁" checked><span>🎁</span></label>
+        <label><input type="radio" name="gift" value="💜"><span>💜</span></label>
+        <label><input type="radio" name="gift" value="⭐"><span>⭐</span></label>
+        <label><input type="radio" name="gift" value="🍬"><span>🍬</span></label>
+      </div>
+      <label for="nameInput">Your name</label>
+      <input id="nameInput" maxlength="30" required placeholder="What should we call you?">
+      <label for="messageInput">Your message</label>
+      <textarea id="messageInput" maxlength="200" rows="4" required placeholder="Write something kind…"></textarea>
+      <p class="tiny">Messages are visible to everyone who visits this page.</p>
+      <button type="submit" class="primary">Hang it on the tree</button>
+    </form>
+  </dialog>
+
+  <dialog id="readBox">
+    <button type="button" class="x-button" id="closeRead" aria-label="Close">×</button>
+    <div id="readGift" class="read-gift">🎁</div>
+    <h2 id="readName">A gift from someone</h2>
+    <p id="readMessage"></p>
+    <button type="button" class="outline" id="readDone">Aww, thanks!</button>
+  </dialog>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
