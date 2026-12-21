@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#151515">
+  <title>PIXELCORE // Holiday Save Point</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <main class="page">
+    <header class="hero">
+      <div class="topline"><span>✦ HOLIDAY PATCH 2026</span><span class="status"><i></i> ONLINE-ish</span></div>
+      <img class="merry-art" src="merry-christmas-pixel-art.jpg" alt="Pixel art Merry Christmas">
+      <p class="eyebrow">a tiny festive side quest / no cringe allowed</p>
+      <h1>THE <span>GIFT TREE</span><b>_</b></h1>
+      <p class="subtitle">Your mission: drop a lil kindness, decorate the tree, make someone's day. <strong>easy XP.</strong></p>
+      <div class="quest"><span>QUEST 01</span><span>Leave a gift. Collect good vibes.</span><span>★ +100 KINDNESS</span></div>
+    </header>
+
+    <section class="tree-card panel" aria-label="Interactive Christmas tree">
+      <div class="section-head"><span class="tag">[ TREE.EXE ]</span><span id="giftCount">00 GIFTS</span></div>
+      <p class="microcopy">tap a spot on the tree to drop your loot</p>
+      <div id="treeArea" class="tree-area">
+        <img class="tree-art" src="christmas-tree-art.jpg" alt="Pixel Christmas tree with colorful ornaments">
+        <div id="ornaments" aria-live="polite"></div>
+      </div>
+      <button id="hangButton" class="primary">+ DROP A GIFT</button>
+      <p class="hint" id="hint">[ choose a spot // leave a wholesome message ]</p>
+      <img class="pixel-bars" src="pixel-bars.jpg" alt="Pixel music-player inspired decorative bars">
+    </section>
+
+    <section class="wall panel">
+      <div class="section-head"><span class="tag">[ MESSAGE_LOG ]</span><span>LIVE FEED</span></div>
+      <h2>THE GOOD VIBES ARCHIVE<span>_</span></h2>
+      <p class="microcopy">click an ornament. unlock the message. wholesome loot only.</p>
+      <div id="messageList" class="message-list"><p class="empty">NO GIFTS YET // be the first player to drop one.</p></div>
+    </section>
+
+    <section class="asset-zone">
+      <div class="asset-card"><img src="pixel-santa.jpg" alt="Pixel Santa sprite"><p>NPC SANTA // seasonal support</p></div>
+      <div class="asset-card"><img src="hoho-reindeer.jpg" alt="Pixel HO HO HO and reindeer artwork"><p>HOLIDAY STATUS // 100% human-made vibes</p></div>
+    </section>
+    <section class="asset-card icon-card">
+      <p class="tag">[ INVENTORY / ORNAMENT PACK ]</p>
+      <img src="xmas-icons-sheet.jpg" alt="Pixel Christmas icon sheet">
+      <img src="red-xmas-icons.jpg" alt="Pixel Christmas ornament sheet">
+    </section>
+    <footer><span>MADE WITH PIXELS + KINDNESS</span><span>GG, HAPPY HOLIDAYS ♥</span></footer>
+  </main>
+
+  <dialog id="writeBox">
+    <form id="giftForm">
+      <button type="button" class="x-button" id="cancelWrite" aria-label="Close">×</button>
+      <p class="tag">[ NEW DROP // PLAYER INPUT ]</p>
+      <h2>GIFT INCOMING<span>_</span></h2>
+      <p>Pick your ornament loot:</p>
+      <div class="picker">
+        <label><input type="radio" name="gift" value="🎁" checked><span>🎁</span></label>
+        <label><input type="radio" name="gift" value="💜"><span>💜</span></label>
+        <label><input type="radio" name="gift" value="⭐"><span>⭐</span></label>
+        <label><input type="radio" name="gift" value="🍬"><span>🍬</span></label>
+      </div>
+      <label for="nameInput">PLAYER TAG</label>
+      <input id="nameInput" maxlength="30" required placeholder="what do we call u?">
+      <label for="messageInput">YOUR MESSAGE</label>
+      <textarea id="messageInput" maxlength="200" rows="4" required placeholder="drop a nice lil message. no essay needed..."></textarea>
+      <p class="tiny">Public feed alert: everyone visiting can read this message. keep private info outta here.</p>
+      <button type="submit" class="primary">CONFIRM GIFT // LET IT DROP</button>
+    </form>
+  </dialog>
+
+  <dialog id="readBox">
+    <button type="button" class="x-button" id="closeRead" aria-label="Close">×</button>
+    <p class="tag">[ LOOT UNLOCKED ]</p>
+    <div id="readGift" class="read-gift">🎁</div>
+    <h2 id="readName">GIFT FROM PLAYER<span>_</span></h2>
+    <p id="readMessage"></p>
+    <button type="button" class="outline" id="readDone">NICE. +1 GOOD VIBE</button>
+  </dialog>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
